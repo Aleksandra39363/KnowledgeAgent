@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+backend/data/*.sqlite3-*
+*-v0-backup
+.env
+.env.*
+!.env.example
+
+# Credentials
+secrets/
+credentials.json
